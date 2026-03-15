@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <link rel="stylesheet" href="./src/shuffle.css" />
+    <link rel="stylesheet" href="./src/rotation.css" />
+    <link rel="stylesheet" href="./src/assets/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./src/styles/slideshow.css" />
+    <title>shuffle</title>
+  </head>
+  <body class="gradient index mobi-navigation-bar swiper-lazy review-lazy">
+    <div id="app">
+      <!-- <div class="slideshow-wrapper">
+        <swiper-container
+          slides-per-view="1"
+          speed="500"
+          loop="true"
+          autoplay="true"
+        >
+          <swiper-slide>
+            <div class="item red">
+              <button>Button 1</button>
+            </div>
+          </swiper-slide>
+          <swiper-slide>
+            <div class="item green">
+              <button>Button 2</button>
+            </div>
+          </swiper-slide>
+          <swiper-slide>
+            <div class="item blue">
+              <button>Button 3</button>
+            </div>
+          </swiper-slide>
+        </swiper-container>
+      </div> -->
+      <slide-section 
+        class="swiper"
+        data-mobile="2"
+        data-desktop="4"
+      >
+        <slide-section-pagination class="custom-swiper-navigation">
+          <button class="custom-swiper-button-prev">Prev</button>
+            <div><span class="custom-swiper-content-index-label">1</span> / <span class="custom-swiper-content-total-slides">8</span></div>
+          <button class="custom-swiper-button-next">Next</button>
+        </slide-section-pagination>
+        <div class="swiper-wrapper">
+            <!-- Slides -->
+            <div class="swiper-slide">
+              <div>
+                <div class="swiper-item">Slide 1</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div>
+                <div class="swiper-item">Slide 2</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div>
+                <div class="swiper-item">Slide 3</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div>
+                <div class="swiper-item">Slide 4</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div>
+                <div class="swiper-item">Slide 5</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div>
+                <div class="swiper-item">Slide 6</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div>
+                <div class="swiper-item">Slide 7</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </slide-section>
+    </div>
+
+    <!-- <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/assets/slideshow.js"></script> -->
+    <script src="/src/assets/swiper-bundle.min.js"></script>
+    <script type="module" src="/src/carousel.js"></script>
+  </body>
+</html>
